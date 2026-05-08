@@ -1,6 +1,6 @@
 interface Course {
   code: string;
-  coursenaem: string;
+  coursename: string;
   progression: string;
   syllabus: string;
 }
