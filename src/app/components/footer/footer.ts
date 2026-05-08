@@ -1,5 +1,6 @@
 import { Component, ViewEncapsulation } from '@angular/core';
-import { Theme } from "../../logic/theme-button/theme-button";
+import { Theme } from '../theme-button/theme-button';
+
 
 @Component({
   selector: 'app-footer',

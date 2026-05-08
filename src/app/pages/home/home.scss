@@ -1,7 +1,55 @@
 @use '../../scss/core/' as *;
+@use "sass:color";
 
 .home-main {
   grid-template-rows: auto auto 1fr;
   gap: 2rem;
   justify-items: center;
+}
+
+.table-container {
+  display: grid;
+  gap: 2rem;
+  width: min(100%, 1000px);
+}
+
+.search-bar {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  input {
+    padding: 4px;
+    border: 1px solid $text-primary;
+    border-radius: 4px;
+    color: $text-primary;
+  }
+}
+
+
+table {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  width: 100%;
+  th {
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  th:nth-child(1), td:nth-child(1) {
+    text-align: center;
+  }
+  th:nth-child(2), td:nth-child(2) {
+    text-align: start;
+  }
+  th:nth-child(3), td:nth-child(3) {
+    text-align: center;
+  }
+}
+
+thead, tbody, tr {
+  display: contents;
+}
+
+td, th {
+  padding: 0.5rem 1rem;
+  border-bottom: 1px solid color-mix(in srgb, var(--text-primary), transparent 50%);;
 }
