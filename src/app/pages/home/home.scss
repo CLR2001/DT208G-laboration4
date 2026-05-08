@@ -1,0 +1,7 @@
+@use '../../scss/core/' as *;
+
+.home-main {
+  grid-template-rows: auto auto 1fr;
+  gap: 2rem;
+  justify-items: center;
+}
