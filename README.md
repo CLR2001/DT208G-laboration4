@@ -12,7 +12,7 @@ Denna webbplats är skapad med hjälp av ramverket angular och använder sig av 
 * **HttpClient:** HttpClient gör det möjligt att hämta extern data med endast några få rader kod i jämförelse med "vanliga" fetch-anrop.
 
 ## ⬀ Länk till webbplats
-[Webbplats](https://dt208g-laboration4.clr.server.com/)
+[Webbplats](https://dt208g-laboration4.clr-server.com/)
 
 ## ⬢ Utvecklare
 **Ludvig Rosenqvist** — *Student*
